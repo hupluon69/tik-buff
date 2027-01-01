@@ -1,22 +1,22 @@
 {
   "https://tikfollowers.com|": {
-    "token": "t1.t3d706d76.tools.tqx8ew.Ynse5TFMi-W_sNrIronBQk9GahAww6iNvrSemsrL8tg",
-    "expires_at": 1798739612.5979192,
+    "token": "t1.t3d706d76.tools.tqxorg.uc6mzXgJySrgE9YEdu6Xsms9PdBVzJKen6wLPmAbnQg",
+    "expires_at": 1798760800.913608,
     "sitekey": "0x4AAAAAAG_jpXIdDZYT0yVP",
     "cookies": {},
     "cool_until": 0.0,
     "cool_reason": "",
     "fail_level": 0,
-    "saved_at": 1798737872.5979252
+    "saved_at": 1798759060.9136145
   },
   "https://tikfames.com|": {
-    "token": "t1.d1.tools.tqx8ex.piUzEAGEd1jg7wqJ8O5-wOYnr8luaWVhFvJI_r6xCjk",
-    "expires_at": 1798739613.078551,
+    "token": "t1.d1.tools.tqxorh.nCQZIsIrN5m2u7L2XNS5ObHV46LlgDYBgGUFWCnssuA",
+    "expires_at": 1798760801.4166682,
     "sitekey": "0x4AAAAAAG_jpXIdDZYT0yVP",
     "cookies": {},
     "cool_until": 0.0,
     "cool_reason": "",
     "fail_level": 0,
-    "saved_at": 1798737873.078557
+    "saved_at": 1798759061.4166734
   }
 }
