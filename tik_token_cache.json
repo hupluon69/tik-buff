@@ -2,21 +2,21 @@
   "https://tikfollowers.com|": {
     "token": "",
     "expires_at": 0.0,
-    "sitekey": "0x4AAAAAAG_jpXIdDZYT0yVP",
+    "sitekey": "",
     "cookies": {},
-    "cool_until": 1798835502.2898333,
+    "cool_until": 1798867601.0997849,
     "cool_reason": "Cloudflare WAF chặn /api/token (403 HTML)",
     "fail_level": 6,
-    "saved_at": 1798833693.2487438
+    "saved_at": 1798865799.0147207
   },
   "https://tikfames.com|": {
     "token": "",
     "expires_at": 0.0,
-    "sitekey": "0x4AAAAAAG_jpXIdDZYT0yVP",
+    "sitekey": "",
     "cookies": {},
-    "cool_until": 1798835435.344536,
+    "cool_until": 1798867613.3242207,
     "cool_reason": "Cloudflare WAF chặn /api/token (403 HTML)",
     "fail_level": 6,
-    "saved_at": 1798833632.3923962
+    "saved_at": 1798865812.6901057
   }
 }
