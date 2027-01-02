@@ -1,22 +1,22 @@
 {
   "https://tikfollowers.com|": {
-    "token": "",
-    "expires_at": 0.0,
-    "sitekey": "",
+    "token": "t1.t3d706d76.tools.tr063d.QyQtGASrDTPwDU714IwSgG2u8Aqj63G8g35FtQg0KH4",
+    "expires_at": 1798876573.7229784,
+    "sitekey": "0x4AAAAAAG_jpXIdDZYT0yVP",
     "cookies": {},
-    "cool_until": 1798867601.0997849,
-    "cool_reason": "Cloudflare WAF chặn /api/token (403 HTML)",
-    "fail_level": 6,
-    "saved_at": 1798865799.0147207
+    "cool_until": 0.0,
+    "cool_reason": "",
+    "fail_level": 0,
+    "saved_at": 1798874833.7229846
   },
   "https://tikfames.com|": {
-    "token": "",
-    "expires_at": 0.0,
-    "sitekey": "",
+    "token": "t1.d1.tools.tr063z._JpSwMPhJ2r2VGYkrsA9F78wh6JmdwvyMWE_2bU7knI",
+    "expires_at": 1798876595.2350426,
+    "sitekey": "0x4AAAAAAG_jpXIdDZYT0yVP",
     "cookies": {},
-    "cool_until": 1798867613.3242207,
-    "cool_reason": "Cloudflare WAF chặn /api/token (403 HTML)",
-    "fail_level": 6,
-    "saved_at": 1798865812.6901057
+    "cool_until": 0.0,
+    "cool_reason": "",
+    "fail_level": 0,
+    "saved_at": 1798874855.23505
   }
 }
